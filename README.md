@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Alexandre 👋
 
-<!--
-**alexchaussadas/alexchaussadas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Engineering student at **IMT Mines Albi** (France), specializing in **materials science**
+📚 Background: two years of *classes préparatoires* (physics & chemistry track)
+🤖 Currently learning: machine learning & AI
+✈️ Aviation enthusiast (BIA certified)
 
-Here are some ideas to get you started:
+## 🛠️ Projects
+- **Image super-resolution (×2)**: upscaling algorithm in pure Python
+- **Root-finding methods**: numerical analysis project in MATLAB
+- **Autonomous solar panel cleaning**: research project on vibration-based cleaning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Tools
+Python · MATLAB · SQL · Git
+
+## 📫 Contact
+[LinkedIn](https://www.linkedin.com/in/ton-profil)
